@@ -46,7 +46,7 @@ Follow these steps to get the project running locally:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Srabon444/weather-app-fe-quantigo.git
+   git clone https://github.com/ashrafulsh/weather-app-fe-quantigo.git
    cd weather-app-fe-quantigo
    ```
 
